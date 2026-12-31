@@ -1,0 +1,86 @@
+* {
+        margin: 0;
+            padding: 0;
+                box-sizing: border-box;
+                }
+
+                body {
+                    background: #101114;
+                        color: #ffffff;
+                            font-family: Arial, sans-serif;
+                                min-height: 100vh;
+                                }
+
+                                header {
+                                    padding: 30px;
+                                        background: #191b20;
+                                            border-bottom: 1px solid #303238;
+                                            }
+
+                                            header h1 {
+                                                font-size: 28px;
+                                                    letter-spacing: 3px;
+                                                    }
+
+                                                    header span {
+                                                        color: #45d6a0;
+                                                        }
+
+                                                        header p {
+                                                            color: #858991;
+                                                                margin-top: 8px;
+                                                                    font-size: 11px;
+                                                                        letter-spacing: 3px;
+                                                                        }
+
+                                                                        .workspace {
+                                                                            padding: 25px;
+                                                                                max-width: 900px;
+                                                                                    margin: auto;
+                                                                                    }
+
+                                                                                    .workspace h2 {
+                                                                                        margin-bottom: 25px;
+                                                                                        }
+
+                                                                                        .preview {
+                                                                                            background: #202329;
+                                                                                                border: 1px solid #343941;
+                                                                                                    border-radius: 15px;
+                                                                                                        min-height: 300px;
+                                                                                                            display: flex;
+                                                                                                                flex-direction: column;
+                                                                                                                    align-items: center;
+                                                                                                                        justify-content: center;
+                                                                                                                            gap: 15px;
+                                                                                                                            }
+
+                                                                                                                            .alien {
+                                                                                                                                font-size: 85px;
+.preview h3 {
+        letter-spacing: 4px;
+        }
+
+        .preview p {
+            color: #9298a3;
+            }
+
+            button {
+                margin-top: 25px;
+                    padding: 15px 25px;
+                        background: #45d6a0;
+                            color: #101114;
+                                border: none;
+                                    border-radius: 8px;
+                                        font-weight: bold;
+                                            font-size: 15px;
+                                            }
+
+                                            footer {
+                                                text-align: center;
+                                                    padding: 30px;
+                                                        color: #777d87;
+                                                            font-size: 11px;
+                                                            }
+                                                            
+}
